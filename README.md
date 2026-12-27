@@ -12,6 +12,18 @@ place and shown to you before it runs, and on a machine without a capable
 adapter the active steps run as a dry run: they print the exact command they
 would have run and change nothing on the air.
 
+## At a glance
+
+| | |
+|---|---|
+| Kind | Original |
+| Status | Active |
+| Language | Python |
+| Requires | Python 3.10+ on Linux, plus the system Wi-Fi tools |
+| Skill area | Tooling and automation |
+| Scope | Authorized testing only |
+| License | MIT |
+
 ## Authorization and scope
 
 **Use airkit only on networks you own, or networks you have explicit written
