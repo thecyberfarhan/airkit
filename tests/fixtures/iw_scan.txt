@@ -1,0 +1,69 @@
+BSS 00:11:22:aa:bb:cc(on wlan0)
+	TSF: 1203948576 usec (0d, 00:20:03)
+	freq: 2437
+	beacon interval: 100 TUs
+	capability: ESS Privacy ShortSlotTime (0x0411)
+	signal: -42.00 dBm
+	last seen: 8 ms ago
+	SSID: HomeNet
+	DS Parameter set: channel 6
+	RSN:	 * Version: 1
+		 * Group cipher: CCMP
+		 * Pairwise ciphers: CCMP
+		 * Authentication suites: PSK
+		 * Capabilities: 16-PTKSA-RC 1-GTKSA-RC (0x000c)
+BSS de:ad:be:ef:00:03(on wlan0)
+	freq: 5200
+	capability: ESS Privacy (0x0411)
+	signal: -58.00 dBm
+	SSID: SecureCorp
+	* primary channel: 40
+	RSN:	 * Version: 1
+		 * Group cipher: CCMP
+		 * Pairwise ciphers: CCMP
+		 * Authentication suites: SAE
+		 * Capabilities: 0x000c
+BSS de:ad:be:ef:00:04(on wlan0)
+	freq: 2437
+	capability: ESS Privacy (0x0411)
+	signal: -63.00 dBm
+	SSID: MixedMode
+	DS Parameter set: channel 6
+	RSN:	 * Version: 1
+		 * Group cipher: CCMP
+		 * Pairwise ciphers: CCMP
+		 * Authentication suites: PSK SAE
+		 * Capabilities: 0x008c
+	WPS:	 * Version: 1.0
+		 * Wi-Fi Protected Setup State: 2 (Configured)
+BSS de:ad:be:ef:00:07(on wlan0)
+	freq: 2412
+	capability: ESS Privacy (0x0411)
+	signal: -70.00 dBm
+	SSID: OldWpa
+	DS Parameter set: channel 1
+	WPA:	 * Version: 1
+		 * Group cipher: TKIP
+		 * Pairwise ciphers: TKIP
+		 * Authentication suites: PSK
+BSS de:ad:be:ef:00:02(on wlan0)
+	freq: 2412
+	capability: ESS Privacy ShortSlotTime (0x0411)
+	signal: -75.00 dBm
+	SSID: LegacyAP
+	DS Parameter set: channel 1
+BSS de:ad:be:ef:00:01(on wlan0)
+	freq: 2462
+	capability: ESS ShortSlotTime (0x0401)
+	signal: -55.00 dBm
+	SSID: CoffeeShop Free
+	DS Parameter set: channel 11
+	WPS:	 * Version: 1.0
+BSS de:ad:be:ef:00:05(on wlan0)
+	freq: 5240
+	capability: ESS Privacy (0x0411)
+	signal: -80.00 dBm
+	SSID: 
+	* primary channel: 48
+	RSN:	 * Version: 1
+		 * Authentication suites: PSK

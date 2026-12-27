@@ -1,0 +1,12 @@
+Wiphy phy2
+	wiphy index: 2
+	Supported Ciphers:
+		* CCMP-128 (00-0f-ac:4)
+	Supported interface modes:
+		 * managed
+		 * P2P-client
+		 * P2P-GO
+	Band 1:
+		Capabilities: 0x1062
+	valid interface combinations:
+		 * #{ managed } <= 1,

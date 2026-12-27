@@ -1,0 +1,14 @@
+phy#1
+	Interface wlan1
+		ifindex 5
+		wdev 0x100000001
+		addr aa:bb:cc:dd:ee:ff
+		type monitor
+		txpower 20.00 dBm
+phy#0
+	Interface wlan0
+		ifindex 3
+		wdev 0x1
+		addr 00:11:22:33:44:55
+		type managed
+		channel 36 (5180 MHz), width: 80 MHz

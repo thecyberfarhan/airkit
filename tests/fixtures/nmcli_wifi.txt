@@ -1,0 +1,8 @@
+*:00\:11\:22\:AA\:BB\:CC:HomeNet-5G:36:5180 MHz:78:WPA2
+ :00\:11\:22\:AA\:BB\:CD:HomeNet:6:2437 MHz:74:WPA2
+ :DE\:AD\:BE\:EF\:00\:01:CoffeeShop Free:11:2462 MHz:60:
+ :DE\:AD\:BE\:EF\:00\:02:LegacyAP:1:2412 MHz:45:WEP
+ :DE\:AD\:BE\:EF\:00\:03:SecureCorp:40:5200 MHz:66:WPA3
+ :DE\:AD\:BE\:EF\:00\:04:MixedMode:6:2437 MHz:52:WPA2 WPA3
+ :DE\:AD\:BE\:EF\:00\:05::48:5240 MHz:33:WPA2
+ :DE\:AD\:BE\:EF\:00\:06:OfficeEnterprise:44:5220 MHz:70:WPA2 802.1X
